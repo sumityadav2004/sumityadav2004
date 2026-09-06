@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Sumit Yadav Aspiring Backend Developer<br>🎓 Education: 3rd Year B.Tech (IT) Student<br><br>🛠️ Backend Stack: Core Java, JDBC, Servlets & JSP<br><br>🚀 Deep Diving: Spring Boot & Microservices<br><br>🧠 Computer Science Fundamentals:<br><br> 🚀 DSA, OOPS, System Design.<br><br>Networking: Knowledge of Computer Networks (TCP/IP, HTTP/S, DNS)<br><br>
+I am Sumit Yadav Aspiring Backend Developer<br>🎓 Education: 4rd Year B.Tech (IT) Student<br><br>🛠️ Backend Stack: Core Java, JDBC, Servlets & JSP<br><br>🚀 Deep Diving: Spring Boot & Microservices<br><br>🧠 Computer Science Fundamentals:<br><br> 🚀 DSA, OOPS, System Design.<br><br>Networking: Knowledge of Computer Networks (TCP/IP, HTTP/S, DNS)<br><br>
 
 
 ## 🌐 Socials:
